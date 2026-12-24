@@ -1,0 +1,12 @@
+$ uv run python docs/assets/demo.py
+POST /v1/notifications  201  pending
+
+receiver got POST /hooks/orders
+  X-Correlation-ID: 2e96173951b54728913a518bb556a581
+  {"text":"Order 4471 has shipped"}
+
+GET /v1/notifications/{id}  sent
+  webhook: sent
+
+same Idempotency-Key again
+  same notification: True, sends: 1

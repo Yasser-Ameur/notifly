@@ -1,0 +1,9 @@
+{"name":"NotiFly","tagline":"One REST API that sends a notification to many channels.","mark":"mark.svg",
+"themes":{
+"dark":{"panel":"#130a26","glow":"#3b1d73","edge":"#3d2a66","body":"#1a0f33","text":"#f1ecfb","dim":"#a797c9","accent":"#ff8a75"},
+"light":{"panel":"#f1ecfb","glow":"#d6c6f7","edge":"#d9cfee","body":"#ffffff","text":"#22143f","dim":"#6c5d8c","accent":"#c4432f"}},
+"hero":{"height":690,"items":[
+{"type":"window","src":"api-docs.png","x":568,"y":44,"w":688,"bar":"localhost:8641/docs"},
+{"type":"terminal","src":"run.txt","x":30,"y":270,"w":560,"size":17,"bar":"demo.py"}]},
+"social":{"top":150,"width":520,"items":[
+{"type":"window","src":"api-docs.png","x":640,"y":48,"w":740,"bar":"localhost:8641/docs"}]}}

@@ -24,8 +24,7 @@ uv run pytest            # enforces ≥95% coverage
 - `src/notifly/application` — use-case services (depend on ports only).
 - `src/notifly/infrastructure` — adapters (DB, providers, Redis, ARQ, metrics).
 - `src/notifly/presentation` — FastAPI routers, schemas, worker jobs.
-- `sdk/` — the first-party Python client (separate package).
-- `tests/` — server tests. `sdk/tests/` — SDK tests.
+- `tests/` — server tests.
 
 ## Architecture rules
 
@@ -38,8 +37,8 @@ uv run pytest            # enforces ≥95% coverage
 ## Testing
 
 - Unit tests use in-memory fakes for all ports.
-- Integration tests run against SQLite locally and the identical suite against
-  PostgreSQL + Redis in CI.
+- Integration tests run against SQLite and a fake Redis (`fakeredis`). CI does
+  not run the tests, so run them before you push.
 - Provider adapters are tested with `httpx.MockTransport` and mocked SMTP.
 
 ## Committing
