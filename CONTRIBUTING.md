@@ -15,7 +15,7 @@ uv run alembic upgrade head
 uv run ruff check .
 uv run ruff format .
 uv run mypy --strict src
-uv run pytest            # enforces ≥95% coverage
+uv run python -m pytest  # enforces ≥95% coverage
 ```
 
 ## Project layout
